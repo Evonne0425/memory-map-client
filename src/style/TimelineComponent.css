@@ -1,0 +1,98 @@
+/* 整体页面 */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #333;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+button:active {
+  background-color: #007b3e;
+}
+
+/* 地图容器 */
+#map {
+  height: 500px;
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* 事件详情部分 */
+.event-details {
+  margin-top: 20px;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.event-details h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.event-details p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+.event-details button {
+  margin-top: 10px;
+  background-color: #f44336;
+  border: none;
+}
+
+.event-details button:hover {
+  background-color: #e53935;
+}
+
+/* 表单输入 */
+input[type="datetime-local"] {
+  margin: 10px 0;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+
+input[type="datetime-local"]:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+label {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+/* PDF 生成按钮 */
+.generate-pdf-button {
+  background-color: #008CBA;
+  margin-top: 20px;
+}
+
+.generate-pdf-button:hover {
+  background-color: #007B9A;
+}
+
+/* 时间轴容器 */
+.timeline-container {
+  margin: 20px 0;
+}

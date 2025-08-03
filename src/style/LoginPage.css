@@ -1,0 +1,101 @@
+/* LoginPage.css */
+
+/* 设置页面背景渐变，给页面一个现代感 */
+.auth-page {
+  display: flex;
+  justify-content: center;  /* 水平居中 */
+  align-items: center;      /* 垂直居中 */
+  height: 100vh;            /* 设置容器的高度为屏幕高度 */
+  margin: 0;                /* 移除浏览器默认的外边距 */
+  background: linear-gradient(to right, #ffffff, #b0b0b0); /* 渐变背景 */
+}
+
+/* 单个表单区域 */
+.auth-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;      /* 水平居中 */
+  justify-content: center;  /* 垂直居中 */
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 10px;      /* 圆角效果 */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);  /* 添加柔和阴影 */
+  width: 100%;
+  max-width: 400px;         /* 限制表单的最大宽度 */
+  text-align: center;       /* 让表单内文字居中 */
+  margin: 20px;
+}
+
+/* 标题 */
+h2 {
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 20px;
+  font-family: 'Arial', sans-serif;  /* 更现代的字体 */
+  font-weight: 600;
+}
+
+/* 输入框样式 */
+.auth-input {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 100%;
+  transition: all 0.3s ease;  /* 输入框的过渡效果 */
+}
+
+.auth-input:focus {
+  outline: none;
+  border-color: #4CAF50; /* 聚焦时改变边框颜色 */
+  box-shadow: 0 0 10px rgba(76, 175, 80, 0.5); /* 聚焦时添加阴影效果 */
+}
+
+/* 按钮样式 */
+.auth-btn {
+  padding: 12px;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  width: 100%; /* 使按钮占满表单宽度 */
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.auth-btn:disabled {
+  background-color: #ddd; /* 禁用时按钮颜色 */
+}
+
+.auth-btn:hover {
+  background-color: #45a049; /* 按钮 hover 效果 */
+  transform: translateY(-2px); /* 按钮悬浮时轻微上升 */
+}
+
+.auth-btn:active {
+  transform: translateY(2px); /* 按钮点击时下沉效果 */
+}
+
+/* 提示信息 */
+.message {
+  margin-top: 15px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.message.success {
+  color: green;
+}
+
+.message.error {
+  color: red;
+}
+
+/* 响应式设计，适应不同屏幕尺寸 */
+@media (max-width: 500px) {
+  .auth-section {
+    padding: 20px;
+    max-width: 90%;
+  }
+}

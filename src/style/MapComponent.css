@@ -1,0 +1,27 @@
+/* 响应式设计 */
+@media (max-width: 768px) {
+    button {
+      padding: 8px 16px;
+      font-size: 14px;
+    }
+  
+    input {
+      width: 100%;  /* 确保输入框宽度适应手机屏幕 */
+    }
+  
+    .map-container {
+      height: 300px;  /* 手机上的地图容器高度 */
+    }
+  }
+  
+.memory-image-container {
+    text-align: center;
+  }
+  
+  .memory-image {
+    max-width: 100%;
+    max-height: 200px;
+    object-fit: contain;  /* 保持图片比例 */
+    border-radius: 8px;   /* 圆角效果 */
+  }
+  
